@@ -1,2 +1,2 @@
-* [Motivação]  
-* [Funcionamento]  
+# Motivação  
+# Funcionamento  

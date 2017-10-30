@@ -10,6 +10,7 @@
 
 <p align="justify">Frozen spots são partes fixas de um framework, existe um encapsulamento das ações, a responsabilidade a nível de solução ocorre por parte do framework.</p>   
 <p align="justify">Existe um frozen spot no framework para criação de relatórios, o utilizador do framework conta com vários modelos implementados de relatórios. Caso seja necessário criar relatório de custos anual, por exemplo, basta utilizar a classe responsável por relatórios anuais.</p> 
+
 ![](images/spots/frozen_spot.png)
 [Clique aqui para ampliar](images/spots/hot_spot.png)
 

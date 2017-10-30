@@ -25,3 +25,6 @@
 ## Caixa Cinza
 
 <p align="justify">O framework Average utiliza tanto hot spots e frozen spots, caracterizando um estrutura de caixa cinza. Existem pontos da aplicação que usuário tem um grande nível de independência podendo adaptar bem as suas necessidades, e existe também uma parte engessada onde não é necessário grande customização, em que a utilização deve acontecer por composição.</p>
+
+![](images/spots/frozen_hot.png)
+[Clique aqui para ampliar](images/spots/hot_spot.png)

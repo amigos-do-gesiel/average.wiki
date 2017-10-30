@@ -10,13 +10,16 @@
 
 <p align="justify">Frozen spots são partes fixas de um framework, existe um encapsulamento das ações, a responsabilidade a nível de solução ocorre por parte do framework.</p>   
 <p align="justify">Existe um frozen spot no framework para criação de relatórios, o utilizador do framework conta com vários modelos implementados de relatórios. Caso seja necessário criar relatório de custos anual, por exemplo, basta utilizar a classe responsável por relatórios anuais.</p> 
-Como pode ser observado no [diagrama de classes]()
+![](images/spots/frozen_spot.png)
+[Clique aqui para ampliar](images/spots/hot_spot.png)
 
 ## Hot Spots 
 
 <p align="justify">Hot spots são partes genéricas do framework, que são adaptadas a partir da necessidade, sua reutilização acontece principalmente por herança e padrões de projetos.</p>  
 <p align="justify">Pode ser evidenciado o uso de hot spots no framework na parte de geração de gráficos específicos, o utilizador necessita gerar um relatório bem especifico que não foi engessado pela aplicação, como por exemplo, relatórios das ultimas 3 semanas, então é necessário herdar da classe responsável pelas estatísticas e adaptar as suas necessidades.</p>
-pode se observado no [diagrama de classes]().
+
+![](images/spots/hot_spot.png)
+[Clique aqui para ampliar](images/spots/hot_spot.png)
 
 ## Caixa Cinza
 

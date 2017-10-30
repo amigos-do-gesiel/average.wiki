@@ -1,6 +1,6 @@
 >## Average Framework
 * [Sobre](https://github.com/amigos-do-gesiel/average/wiki/Home)  
-* [Proposta]()
+* [Proposta](https://github.com/amigos-do-gesiel/average/wiki/Especificacao-da-proposta)
 * [Spots]()
 * [Reutilização]()
 * [Empacotamento]()

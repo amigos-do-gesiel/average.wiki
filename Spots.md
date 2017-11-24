@@ -9,7 +9,7 @@
 ## Frozen Spots
 
 <p align="justify">Frozen spots são partes fixas de um framework, existe um encapsulamento das ações, a responsabilidade a nível de solução ocorre por parte do framework.</p>
-<p align="justify">Logo abaixo temos o diagrama de classes do Average-framework, com distição entre hot e frozen spots, por corres, azul para frozen spots, madeira para hot.</p>
+<p align="justify">Logo abaixo temos o diagrama de  classes do Average-framework, com distição entre hot e frozen spots, por corres, azul para frozen spots, madeira para hot.</p>
 
 ![](images/spots/frozen_hot.png)
 [Clique aqui para ampliar](images/spots/frozen_hot.png)

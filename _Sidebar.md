@@ -9,8 +9,8 @@
 >### Arquitetura
 * [Diagrama de Classes](https://github.com/amigos-do-gesiel/average/wiki/Diagrama-de-Classe)
 * [Spots](https://github.com/amigos-do-gesiel/average/wiki/Spots)
-* [Estilo Arquitetural](https://github.com/amigos-do-gesiel/average/wiki/Estilo-Arquitetural)
-* [Reutilização](https://github.com/amigos-do-gesiel/average/wiki/Reutiliza%C3%A7%C3%A3o)
+* Estilo Arquitetural
+* Reutilização
 
 >### Tecnologias
 * [Pré-requisitos](https://github.com/amigos-do-gesiel/average/wiki/Pr%C3%A9-requisitos)

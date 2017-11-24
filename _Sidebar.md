@@ -13,10 +13,10 @@
 * Reutilização
 
 >### Tecnologias
-* [Pré-requisitos](https://github.com/amigos-do-gesiel/average/wiki/Pr%C3%A9-requisitos)
-* [Empacotamento](https://github.com/amigos-do-gesiel/average/wiki/Empacotamento)
-* [Dependências](https://github.com/amigos-do-gesiel/average/wiki/Depend%C3%AAncias)
-* [Average CLI](https://github.com/amigos-do-gesiel/average/wiki/Average-CLI)
+* Pré-requisitos
+* Empacotamento
+* Dependências
+* Average CLI
 
 >### Uso
 * Instalação

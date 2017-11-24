@@ -19,111 +19,48 @@ O *product backlog* ou backlog do produto é um artefato adotado por algumas met
 
 ***US01***
 
-Cadastrar doador - Eu, como telefonista, gostaria de cadastrar
-um novo doador para integrá-lo ao sistema de doações.
+Eu, como usuário, desejo armazenar minhas informações fiscais no formato diário, mensal e anual para fins estatísticos.
 
 ***US02***
 
- Alterar dados do doador - Eu, como telefonista, gostaria de
-alterar os dados de um doador existente para manter o sistema atualizado.
+Eu, como usuário, desejo exportar dados da aplicação nos formatos JSON e XML para auxiliar na visualização e manipulação dos mesmos.
 
 ***US03***
 
- Visualizar doador - Eu, como telefonista, quero poder visualizar
-os dados de um doador para poder utilizar essas informações.
+Eu, como usuário, desejo que a aplicação atualize automaticamente os dados diários, mensais e anuais do banco de dados para automatizar a coleta dos mesmos.
 
 ***US04***
 
-Desativar doador - Eu, como telefonista, quero poder desativar a
-interação com um doador sem excluí-lo do sistema para facilitar o uso do mesmo.
+Eu, como desenvolvedor, desejo adicionar estatísticas diárias as mensais, para que seja possível gerar a estatística mensal.
 
 ***US05***
 
- Ativar doador - Eu, como telefonista, quero poder ativar um
-doador no sistema para poder agendar suas futuras doações.
+Eu, como desenvolvedor, desejo adicionar estatísticas mensais a anuais, para que seja possível gerar a estatística anual.
 
 ***US06***
 
- Notificar doador - Eu, como administrador, gostaria de notificar
-doadores via e-mail automaticamente para ter mais contato com os doadores.
+Eu, como desenvolvedor, desejo atualizar a estatística diária, a partir do observado.
 
 ***US07***
 
- Cadastrar usuários - ​Eu, como administrador, quero poder cadastrar usuários no sistema para que eles possuam acesso.
+Eu, como desenvolvedor, desejo transformar um objeto Python em um formato válido XML.
 
 ***US08***
 
- Bloquear usuários cadastrados - ​Eu, como administrador,
-quero poder bloquear acesso de usuários cadastrados em determinados horários do
-dia para impedir acesso indevido ao sistema.
+Eu, como desenvolvedor, desejo transformar o objeto JavaScript em JSON.
 
 ***US09***
 
- Excluir usuários cadastrados - ​Eu, como administrador, quero
-poder excluir um usuário cadastrado no sistema para impedir que alguém que não
-possua mais permissão acesse o sistema.
+Eu, como desenvolvedor, desejo padronizar o JSON com o formato padronizado da comunidade JSON API.
 
-***US010***
+***US10***
 
- Solicitar nova senha - ​Eu, como telefonista, quero poder
-solicitar uma nova senha de acesso para possíveis casos de perca da mesma.
+Eu, como usuário, desejo gerar relatórios das receitas diárias em um dashboard na página inicial, para fazer um acompanhamento das receitas do dia.
 
 ***US11***
 
- Realizar login - ​Eu, como telefonis***ta, quero poder efetuar login
-no sistema para utilização do mesmo.
+Eu, como usuário, desejo gerar relatórios da receita mensal para melhor gerenciar o caixa , em um dashboard, na minha página inicial do sistema, para um melhor acompanhamento das receitas através do gráfico de barras.
 
 ***US12***
 
-Alterar dados dos usuários - ​Eu, como telefonista, quero poder
-alterar meus dados cadastrados no sistema para correção de possíveis erros ou
-mudanças.
-
-***US13***
-
- Cadastrar doação - ​Eu, como administrador, gostaria de
-cadastrar uma doação realizada para manter um histórico de doações no sistema.
-
-***US14***
-
-Agendar doação - ​Eu, como telefonista, gostaria de agendar
-uma doação a ser realizada para organizar as coletas.
-
-***US15***
-
- Visualizar doação - ​Eu, como telefonista, gostaria de visualizar
-os dados/detalhes de uma doação para manter a conformidade com atividades
-realizadas no instituto.
-
-***US16***
-
- Atualizar doação - ​Eu, como telefonista, gostaria de atualizar os
-dados de uma doação para consertar possíveis erros ou registrar mudanças na
-doação.
-
-***US17***
-
- Reagendar doação - ​Eu, como telefonista, gostaria de reagendar
-uma doação para haver flexibilidade de agendamento no sistema.
-
-***US18***
-
- Cancelar doação - ​Eu, como telefonista, gostaria de cancelar
-uma doação para adequar o sistema a possíveis imprevistos.
-
-
-***US19***
-
- Gerar relatórios diários das receitas - ​Eu, como administrador,
-desejo gerar relatórios das receitas diarias para melhor gerenciar o caixa.
-
-
-***US20***
-
-Gerar relatórios mensais das entradas financeiras - ​Eu, como
-administrador, desejo gerar relatórios das entradas mensais para melhor gerenciar mensalmente o caixa.
-
-***US21***
-
- Gerar relatórios anuais dos fundos recebidos - ​Eu, como
-administrador, desejo gerar relatórios dos fundos recebidos para melhor gerenciar anualmente o caixa.
+Eu, como administrador ou secretário, desejo ver o relatório das receitas anual, para ter uma visão do das receitas anual do instituto, através de dois gráficos, um de pizza em porcentagem e outro de barras com valores em reais.

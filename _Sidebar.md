@@ -7,6 +7,11 @@
 * [Spots](https://github.com/amigos-do-gesiel/average/wiki/Spots)
 * Reutilização
 
+>### Requisitos
+*[Documento de Visão](https://github.com/amigos-do-gesiel/average/wiki/Documento-de-Visão)
+*[Backlog do Produto](https://github.com/amigos-do-gesiel/average/wiki/Backlog-do-Produto)
+
+
 >### Tecnologias
 * Pré-requisitos
 * Empacotamento

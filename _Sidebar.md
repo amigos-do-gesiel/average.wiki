@@ -12,7 +12,7 @@
 * [Reutilização](https://github.com/amigos-do-gesiel/average/wiki/Reutiliza%C3%A7%C3%A3o)
 
 >### Tecnologias
-* [Pré-requisitos]()
+* [Pré-requisitos](https://github.com/amigos-do-gesiel/average/wiki/Pr%C3%A9-requisitos)
 * [Empacotamento](https://github.com/amigos-do-gesiel/average/wiki/Empacotamento)
 * [Dependências](https://github.com/amigos-do-gesiel/average/wiki/Depend%C3%AAncias)
 * [Average CLI](https://github.com/amigos-do-gesiel/average/wiki/Average-CLI)

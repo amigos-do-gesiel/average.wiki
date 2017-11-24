@@ -17,6 +17,6 @@
 * Dependências
 
 >### Uso
-* Instalação
-* Instanciação
+* [Instalação](https://github.com/amigos-do-gesiel/average/wiki/Instala%C3%A7%C3%A3o)
+* [Instanciação](https://github.com/amigos-do-gesiel/average/wiki/Instancia%C3%A7%C3%A3o)
 * [Licença](https://github.com/amigos-do-gesiel/average/blob/development/LICENSE)

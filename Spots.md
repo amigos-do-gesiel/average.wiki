@@ -8,19 +8,46 @@
 
 ## Frozen Spots
 
-<p align="justify">Frozen spots são partes fixas de um framework, existe um encapsulamento das ações, a responsabilidade a nível de solução ocorre por parte do framework.</p>   
-<p align="justify">Existe um frozen spot no framework para criação de relatórios, o utilizador do framework conta com vários modelos implementados de relatórios. Caso seja necessário criar relatório de custos anual, por exemplo, basta utilizar a classe responsável por relatórios anuais.</p> 
+<p align="justify">Frozen spots são partes fixas de um framework, existe um encapsulamento das ações, a responsabilidade a nível de solução ocorre por parte do framework.</p>
+<p align="justify">Logo abaixo temos o diagrama de classes do Average-framework, com distição entre hot e frozen spots, por corres, azul para frozen spots, madeira para hot.</p>
 
-![](images/spots/frozen_spot.png)
-[Clique aqui para ampliar](images/spots/hot_spot.png)
+![](images/spots/frozen_hot.png)
+[Clique aqui para ampliar](images/spots/frozen_hot.png)
 
-## Hot Spots 
+<p align="justify">Existe um frozen spot no framework para criação de relatórios, o utilizador do framework conta com vários modelos implementados de relatórios. Caso seja necessário criar relatório de custos anual, por exemplo, basta utilizar a classe responsável por relatórios anuais.</p>
 
-<p align="justify">Hot spots são partes genéricas do framework, que são adaptadas a partir da necessidade, sua reutilização acontece principalmente por herança e padrões de projetos.</p>  
+![](images/spots/frozen_spot_statistics.png)
+[Clique aqui para ampliar](images/spots/frozen_spot_statistics.png)
+
+<p align="justify">De forma similar, temos um frozen spot para criação dos gráficos, que são dos tipos DataJson e DataXml. A reutilização do código ocorre por agregação.</p>
+
+![](images/spots/frozen_spot_graphics.png)
+[Clique aqui para ampliar](images/spots/frozen_spot_graphics.png)
+
+<p align="justify">O observer também configura um ponto de extenção frozen.</p>
+
+![](images/spots/frozen_spot_observer.png)
+[Clique aqui para ampliar](images/spots/frozen_spot_observer.png)
+
+## Hot Spots
+
+<p align="justify">Hot spots são partes genéricas do framework, que são adaptadas a partir da necessidade, sua reutilização acontece principalmente por herança e padrões de projetos.</p>
+<p align="justify">Logo abaixo temos o diagrama de classes do Average-framework, com distição entre hot e frozen spots, por corres, azul para frozen spots, madeira para hot.</p>
+
+![](images/spots/frozen_hot.png)
+[Clique aqui para ampliar](images/spots/frozen_hot.png)
+
 <p align="justify">Pode ser evidenciado o uso de hot spots no framework na parte de geração de gráficos específicos, o utilizador necessita gerar um relatório bem especifico que não foi engessado pela aplicação, como por exemplo, relatórios das ultimas 3 semanas, então é necessário herdar da classe responsável pelas estatísticas e adaptar as suas necessidades.</p>
 
-![](images/spots/hot_spot.png)
-[Clique aqui para ampliar](images/spots/hot_spot.png)
+![](images/spots/hot_spot_statistics.png)
+
+[Clique aqui para ampliar](images/spots/hot_spot_statistics.png)
+
+![](images/spots/hot_spot_graphics.png)
+
+[Clique aqui para ampliar](images/spots/hot_spot_statistics.png)
+
+
 
 ## Caixa Cinza
 

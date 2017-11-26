@@ -16,18 +16,18 @@
 
 <p align="justify">Existe um frozen spot no framework para criação de relatórios, o utilizador do framework conta com vários modelos implementados de relatórios. Caso seja necessário criar relatório de custos anual, por exemplo, basta instanciar a classe responsável por relatórios anuais.</p>
 
-![](images/spots/frozen_spot_statistics.png)
-[Clique aqui para ampliar](images/spots/frozen_spot_statistics.png)
+![](images/spots/frozen_spot_statistics_8.png)
+[Clique aqui para ampliar](images/spots/frozen_spot_statistics_8.png)
 
 <p align="justify">De forma similar, temos um frozen spot para criação dos gráficos, que são dos tipos DataJson e DataXml. A reutilização do código ocorre por agregação.</p>
 
-![](images/spots/frozen_spot_graphics.png)
-[Clique aqui para ampliar](images/spots/frozen_spot_graphics.png)
+![](images/spots/frozen_spot_graphics_8.png)
+[Clique aqui para ampliar](images/spots/frozen_spot_graphics_8.png)
 
 <p align="justify">O observer também configura um ponto de extenção frozen.</p>
 
-![](images/spots/frozen_spot_observer.png)
-[Clique aqui para ampliar](images/spots/frozen_spot_observer.png)
+![](images/spots/frozen_spot_observer_8.png)
+[Clique aqui para ampliar](images/spots/frozen_spot_observer_8.png)
 
 ## Hot Spots
 
@@ -39,13 +39,13 @@
 
 <p align="justify">Pode ser evidenciado o uso de hot spots no framework na parte de geração de gráficos específicos, o utilizador necessita gerar um relatório bem especifico que não foi engessado pela aplicação, como por exemplo, relatórios das ultimas 3 semanas, então é necessário herdar da classe responsável pelas estatísticas e adaptar as suas necessidades.</p>
 
-![](images/spots/hot_spot_statistics.png)
+![](images/spots/hot_spot_statistics_8.png)
 
-[Clique aqui para ampliar](images/spots/hot_spot_statistics.png)
+[Clique aqui para ampliar](images/spots/hot_spot_statistics_8.png)
 
-![](images/spots/hot_spot_graphics.png)
+![](images/spots/hot_spot_graphics_8.png)
 
-[Clique aqui para ampliar](images/spots/hot_spot_statistics.png)
+[Clique aqui para ampliar](images/spots/hot_spot_statistics_8.png)
 
 
 

@@ -13,15 +13,13 @@
 * [Diagrama de Classes](https://github.com/amigos-do-gesiel/average/wiki/Diagrama-de-Classe)
 * [Spots](https://github.com/amigos-do-gesiel/average/wiki/Spots)
 * Estilo Arquitetural
-* Reutilização
 
 >### Tecnologias
-* Pré-requisitos
 * Empacotamento
 * Dependências
-* Average CLI
 
 >### Uso
+
 * Instalação
-* Instanciação
-* Licença
+* Licensa
+

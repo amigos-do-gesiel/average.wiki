@@ -40,9 +40,11 @@
 <p align="justify">Pode ser evidenciado o uso de hot spots no framework na parte de geração de gráficos específicos, o utilizador necessita gerar um relatório bem especifico que não foi engessado pela aplicação, como por exemplo, relatórios das ultimas 3 semanas, então é necessário herdar da classe responsável pelas estatísticas e adaptar as suas necessidades.</p>
 
 ![](images/spots/hot_spot_statistics.png)
+
 [Clique aqui para ampliar](images/spots/hot_spot_statistics.png)
 
 ![](images/spots/hot_spot_graphics.png)
+
 [Clique aqui para ampliar](images/spots/hot_spot_statistics.png)
 
 

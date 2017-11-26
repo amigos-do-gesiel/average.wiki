@@ -1,3 +1,5 @@
+>## Introdução
+
 <p align="justify">Average é um framework de código livre, seu objetivo é oferecer uma maneira simples para se gerar relatórios e gráficos. Teve inicio a partir da necessidade gerenciar doações da ONG Pró-Vidas, para que os administradores observem e policiem as doações recebidas, e façam planejamentos de acordo.</p>
 <p align="justify"> Deve ser utilizado juntamente ao Django.</p>
 <p align="justify"> O framework além de encapsular a criação de relatórios promove a reutilização de código, e se preocupa com o desempenho, toda vez que acontece uma alteração nos valores dos gráficos, existe um pre-processamento que evita gargalos quando necessários realizar cálculos. </p>  

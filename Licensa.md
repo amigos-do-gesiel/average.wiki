@@ -1,0 +1,1 @@
+https://github.com/amigos-do-gesiel/average/blob/development/LICENSE

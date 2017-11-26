@@ -6,6 +6,9 @@
 * [Documento de Visão](https://github.com/amigos-do-gesiel/average/wiki/Documento-de-Visão)
 * [Backlog do Produto](https://github.com/amigos-do-gesiel/average/wiki/Backlog-do-Produto)
 
+>### Gerência
+* [Relatório de Riscos](https://github.com/amigos-do-gesiel/average/wiki/Relat%C3%B3rio-de-Riscos)
+
 >### Arquitetura
 * [Diagrama de Classes](https://github.com/amigos-do-gesiel/average/wiki/Diagrama-de-Classe)
 * [Spots](https://github.com/amigos-do-gesiel/average/wiki/Spots)

@@ -1,11 +1,15 @@
 # 1. Diagrama de Classe  
 
-## Versão 4
+## Versão 7
 
-![class_diagram_framework_v04.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/average/images/class_diagram_framework_v04.png)
+![v07](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/average/images/frozen_hot.png)
 
-## Versão 5
-![class_diagram_framework_v05.png](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/average/images/class_diagram_framework_v05.png)
+## Versões anteriores
+
+[v05](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/average/images/class_diagram_framework_v05.png)
+
+[v04](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/average/images/class_diagram_framework_v04.png)
+
 
 # 2. Padrões implementados
 

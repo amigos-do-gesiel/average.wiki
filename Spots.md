@@ -3,7 +3,7 @@
 |    Data    |  Versão |        Descrição       |        Autores          |
 |:----------:|:-------:|:----------------------:|:-----------------------:|
 |30 de outubro de 2017  | 1.0 | Criação do Documento | Anderson Silva |
-
+|26 de Novembro de 2017|1.1|Especificando pontos de extensão|Anderson Silva||
 <p align="justify">O presente documento tem por finalidade apresentar as principais divisões do framework Average. Ilustrando principalmente os pontos de reutilização.</p>
 
 ## Frozen Spots
@@ -47,6 +47,42 @@
 
 [Clique aqui para ampliar](images/spots/hot_spot_statistics_8.png)
 
+# Criando Pontos Customizados de Períodos de Tempos Variados
+
+<p align="justify">Caso seja necessário criar um período de tempo variados que não esteja previamente implementada, para gerar os relátorios, podemos criar um período para se adequar as necessidades.</p>
+
+![](images/spots/point_of_extension.png)
+
+<p align="justify">Pode ser observado na imagem superior que já existem alguns períodos de tempos e necessitamos introduzir um especifico, que não está implementado. A classe StatisticCuston, representa essa nova classe que queremos criar.</p>
+
+<p align="justify">Temos no código abaixo todos os métodos que devemos implementar para que possamos criar nossa classe com o período de tempo que desejamos.</p>
+
+```python
+
+class StatisticTime(models.Model):
+
+    class Meta:
+        abstract = True
+
+    def get_statistic(self):
+        pass
+
+    def add_statisc_time(self):
+        pass
+
+    def remove_statistic_time(self):
+        pass
+
+    def covert_data(self, data_format_statistic):
+        pass
+
+```
+
+<p align="justify"> Abaixo temos a implementação da classe custom.</p>
+
+```python
+
+```
 
 
 ## Caixa Cinza

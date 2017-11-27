@@ -1,8 +1,10 @@
 # 1. Diagrama de Classe  
 
-## Versão 7
+## Versão 8
 
-![v07](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/average/images/frozen_hot.png)
+![V08](images/ClassDiagram8.png)
+
+[v07](https://raw.githubusercontent.com/wiki/amigos-do-gesiel/average/images/frozen_hot.png)
 
 ## Versões anteriores
 

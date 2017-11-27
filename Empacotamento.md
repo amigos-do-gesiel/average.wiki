@@ -6,3 +6,10 @@ O empacotamento do framework average foi feito seguindo os tutoriais fornecidos 
 * Python
 
 ## 3. Configurações utilizadas
+* Configuração utilizada no setup.py 
+
+![setup.py](images/setup.png)
+
+* Configuração utilizada no MANIFEST.in
+
+![MANIFEST.in](images/manifest.png)

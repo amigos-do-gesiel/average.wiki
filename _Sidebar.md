@@ -16,7 +16,7 @@
 
 >### Tecnologias
 * Empacotamento
-* Dependências
+* [Dependências](https://github.com/amigos-do-gesiel/average/wiki/Depend%C3%AAncias)
 
 >### Uso
 

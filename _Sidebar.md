@@ -8,6 +8,7 @@
 
 >### Gerência
 * [Relatório de Riscos](https://github.com/amigos-do-gesiel/average/wiki/Relat%C3%B3rio-de-Riscos)
+* [Trello](https://trello.com/desenho5)
 
 >### Arquitetura
 * [Diagrama de Classes](https://github.com/amigos-do-gesiel/average/wiki/Diagrama-de-Classe)

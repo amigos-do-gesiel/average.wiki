@@ -3,12 +3,15 @@
 |------|--------|------------------------|-------|
 |26/11/2017|0.1| Início do documento| Anderson Silva|
 |26/11/2017|0.2| Importação dos dados | Guilherme Sant'Ana|
+|26/11/2017|0.3| Mais descrições de importação dos dados | Guilherme Sant'Ana|
 
 ## Instalação
 
 Após ser ter instalado as [dependências](https://github.com/amigos-do-gesiel/average/wiki/Depend%C3%AAncias) é necessário configurar alguns arquivos. A seguir é descrito o processo de configuração da aplicação.
 
-### 1. Settings
+### 1. Na pasta do seu projeto
+Para instalar o framework é necessário primeiro executar o comando: `pip install django_average`  
+### 2. Settings
 No arquivo settings.py adicione django-average ao seu INSTALLED_APPS, exemplo::
 
 ```python
@@ -18,17 +21,17 @@ No arquivo settings.py adicione django-average ao seu INSTALLED_APPS, exemplo::
     ]
 ```
 
-### 2. URL
+### 3. URL
 Inclua django-average URLconf na urls.py do seu projeto, exemplo::
 
 ```python
     url(r'^django-average/', include('django-average.urls')),
 ```
 
-### 3. Migrations
+### 4. Migrations
 Execute `python manage.py migrate` para criar as models do django-average.
  
-### 4. Importação dos Dados
+### 5. Importação dos Dados
 Para importar os dados de dentro da aplicação devem ser utilizados os métodos `convert_data()` das classes concretas de `StatistiTime` do framework. No caso da aplicação [IESPV](https://github.com/amigos-do-gesiel/iespv-administrativo), que é uma aplicação em django, o método foi chamado na **view** para realizar a exportação dos dados nos formatos de mês e ano, respectivamente:
 
 ```python
@@ -57,4 +60,19 @@ def donation_chart_year(request,year):
 
     context = {'data_json' : data_json}
 
+```
+Após a importação os dados ficam disponíveis para utilização em qualquer ferramente capaz de plotar gráficos que aceite os formatos JSON ou XML. Como um exemplo temos o projeto [IESPV](https://github.com/amigos-do-gesiel/iespv-administrativo) que utilizou o [Google Charts](https://developers.google.com/chart/) para construir os gráficos. Neste exemplo os dados oriundos do framework encontra-se na variável `data_json`:
+```javascript
+google.charts.load('current', {'packages':['corechart']});
+	google.charts.setOnLoadCallback(drawChart);
+
+	var json_data = {{data_json|safe}}
+	
+	function drawChart() {
+
+	var result = [];
+
+	for(var i in json_data){
+        result.push([i, json_data [i]]);
+	}
 ```

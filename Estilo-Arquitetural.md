@@ -7,7 +7,7 @@
 <p aling='justify'>O estilo arquitetural deste framework é o N Camadas, este estilo organiza o software em um conjunto de camadas, cada camada tem suas atribuições e fornecem um conjunto de serviçoes específicos.</p>
 
 # 3 - Representação da Arquitetura
-O atual projeto utilizará o Model-Template-View (MTV), que é utilizada por padrão pelo framework Django e é uma variação do Model-View-Controller (MVC), como arquitetura que separará em camadas a aplicação, visando a organização e modularização do código. Cada uma das três camadas possui um papel específico e fundamental para o sistema.
+O atual projeto utilizará o Model-Template-View (MTV), que é utilizada por padrão pelo framework Django e é uma variação do Model-View-Controller (MVC), esta arquitetura separa em camadas a aplicação, visando a organização e modularização do código. Cada uma das três camadas possui um papel específico e fundamental para o sistema.
 
 Figura 1 - Representação do MTV.
 

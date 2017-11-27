@@ -12,7 +12,7 @@
 >### Arquitetura
 * [Diagrama de Classes](https://github.com/amigos-do-gesiel/average/wiki/Diagrama-de-Classe)
 * [Spots](https://github.com/amigos-do-gesiel/average/wiki/Spots)
-* Estilo Arquitetural
+* [Estilo Arquitetural](https://github.com/amigos-do-gesiel/average/wiki/Estilo-Arquiterural)
 
 >### Tecnologias
 * Empacotamento

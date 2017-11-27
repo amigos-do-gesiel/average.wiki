@@ -1,8 +1,4 @@
->## Estilo Arquitetural
-## Histórico de Revisão
-| Data       | Versão | Descrição                          | Autor             |
-|------------|--------|------------------------------------|-------------------|
-| 26/11/2017 | 1.0    | Criação da Documentação            | Gesiel Freitas|
+## Estilo Arquitetural
 
 ### 1. Introdução
 <p align='justify'>O Documento de Arquitetura de Software tem como propósito fornecer a projeção e especificação da estrutura geral implementada no sistema, fornecendo todas as informações referentes ao controle da arquitetura, além de informações básicas sobre os requisitos arquiteturais e casos de uso presentes. Ele não se limita a apenas mostrar seu modelo arquitetural, mas também leva em consideração todo o sistema, sendo na fase de desenvolvimento ou na de uso do usuário.</p>

@@ -2,6 +2,7 @@
 | Data | Versão | Descrição da alteração | Autor |
 |------|--------|------------------------|-------|
 |26/11/2017|0.1| Início do documento| Anderson Silva|
+|26/11/2017|0.1.2| Itens 1, 2, 3, 4| Anderson Silva|
 |26/11/2017|0.2| Importação dos dados | Guilherme Sant'Ana|
 |26/11/2017|0.3| Mais descrições de importação dos dados | Guilherme Sant'Ana|
 
